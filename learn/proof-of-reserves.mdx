@@ -1,14 +1,13 @@
 ---
 title: "What is proof of reserves?"
 sidebarTitle: "Proof of reserves"
-description: "What proof of reserves shows, what it doesn't, and how Hoseki proves your Bitcoin."
+description: "What proof of reserves shows, what it doesn't, and how Bitcoin Control Center helps you prove your Bitcoin."
 keywords:
   - "proof of reserves"
   - "proof of ownership"
   - "proof of control"
   - "verification"
   - "attestation"
-  - "hoseki verified"
 ---
 
 **Proof of reserves** shows that someone holds the Bitcoin they say they hold. It's checked against the Bitcoin blockchain, not taken on trust.
@@ -26,11 +25,11 @@ flowchart LR
 ```
 
 1. **The balance.** Anyone can look up a Bitcoin address on the public blockchain. So the balance is easy to check.
-2. **Control.** A balance alone proves nothing. Anyone can copy someone else's address. The holder proves control by **signing a message** in the wallet. Hoseki calls this **proof of control**.
+2. **Control.** A balance alone proves nothing. Anyone can copy someone else's address. The holder proves control by **signing a message** in the wallet. Bitcoin Control Center calls this **proof of control**.
 
 <Info>Signing a message is not a transaction. It doesn't move Bitcoin. See [Keys, xpubs, and signing](/learn/keys-xpubs-and-signing).</Info>
 
-## How Hoseki does it
+## How Bitcoin Control Center helps
 
 1. You connect a wallet using its **public** key. The app finds the wallet's addresses and balances.
 2. You sign a short message with the wallet's key, on your own device.
@@ -45,7 +44,3 @@ flowchart LR
 - **Sole control.** It shows you can sign. It can't rule out that someone else also holds a copy of the keys.
 - **The future.** It shows control when you signed, and balances for the period on the statement. Funds can move later.
 - **Other holdings.** Exchange balances and manual entries aren't proven this way. Statements cover verified self-custody wallets only.
-
-## Proof of reserves for companies
-
-Hoseki also tracks public companies and funds that hold Bitcoin. See the [proof of reserves board](https://www.hoseki.app/proof-of-reserves) on hoseki.app.
