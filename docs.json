@@ -7,7 +7,7 @@
     "light": "#CBD5E1",
     "dark": "#334155"
   },
-  "favicon": "/favicon-hoseki.svg",
+  "favicon": "/favicon-bcc.svg",
   "navigation": {
     "groups": [
       {
@@ -99,7 +99,7 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:support@hoseki.app"
+        "href": "mailto:support@bitcoincontrolcenter.com"
       }
     ],
     "primary": {
@@ -122,14 +122,15 @@
   },
   "footer": {
     "socials": {
-      "website": "https://www.hoseki.app",
-      "github": "https://github.com/hoseki-inc"
+      "website": "https://www.bitcoincontrolcenter.com",
+      "github": "https://github.com/cwilbur12/bitcoin-control-center",
+      "x": "https://x.com/btccontrolctr"
     }
   },
   "description": "Help for Bitcoin Control Center on Mac, Windows and StartOS.",
   "logo": {
-    "light": "/logo/hoseki-light.svg",
-    "dark": "/logo/hoseki-dark.svg",
+    "light": "/logo/bitcoin-control-center.svg",
+    "dark": "/logo/bitcoin-control-center.svg",
     "href": "/"
   },
   "background": {
