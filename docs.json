@@ -7,7 +7,7 @@
     "light": "#CBD5E1",
     "dark": "#334155"
   },
-  "favicon": "/favicon-bcc.svg",
+  "favicon": "/favicon-hoseki.svg",
   "navigation": {
     "groups": [
       {
@@ -129,8 +129,8 @@
   },
   "description": "Help for Bitcoin Control Center on Mac, Windows and StartOS.",
   "logo": {
-    "light": "/logo/bitcoin-control-center.svg",
-    "dark": "/logo/bitcoin-control-center.svg",
+    "light": "/logo/hoseki-light.svg",
+    "dark": "/logo/hoseki-dark.svg",
     "href": "/"
   },
   "background": {
